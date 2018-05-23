@@ -2,7 +2,7 @@
 # Description of the project
 
 Describe your project here ...
-
+Description
 # Team Members
 
 Introduce yourself shortly... 
