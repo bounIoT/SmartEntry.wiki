@@ -8,9 +8,7 @@ Describe your project here ...
 * [Kayahan Taşyaran](https://github.com/ktasyaran)
 * [Ali Kaan Gündüz](https://github.com/alikaang)
 * Tuğçe Delipınar
-
-Introduce yourself shortly... 
-
+ 
 # Repository Structure 
 ### Please put the codes under the following folders. 
 * Node: Code for embedded processing and connectivity
