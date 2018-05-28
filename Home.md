@@ -5,6 +5,10 @@ Describe your project here ...
 
 # Team Members
 
+* Kayahan Taşyaran
+* Ali Kaan Gündüz
+* Tuğçe Delipınar
+
 Introduce yourself shortly... 
 
 # Repository Structure 
