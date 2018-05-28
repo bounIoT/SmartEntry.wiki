@@ -5,7 +5,7 @@ Describe your project here ...
 
 # Team Members
 
-* Kayahan Taşyaran
+* Kayahan Taşyaran [@ktasyaran]
 * Ali Kaan Gündüz
 * Tuğçe Delipınar
 
