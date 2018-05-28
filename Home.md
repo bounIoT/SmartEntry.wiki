@@ -11,10 +11,10 @@ Left to Right:
 * Tuğçe Delipınar 
 
 ### Hardware setup
-*RC522
-*Raspberry Bi Model B
-*Toggle Switch
-*5mm LED and resistors
+* RC522
+* Raspberry Bi Model B
+* Toggle Switch
+* 5mm LED and resistors
 
 ### Schematic:
 
