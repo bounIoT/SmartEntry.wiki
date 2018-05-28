@@ -17,7 +17,7 @@ Left to Right:
 *5mm LED and resistors
 
 ### Schematic:
-*[Schematic](https://docs.google.com/viewer?url=https://github.com/bounIoT/SmartEntry/blob/master/Figures/Raspberry_Schematic.pdf)
+* [Schematic](https://docs.google.com/viewer?url=https://github.com/bounIoT/SmartEntry/blob/master/Figures/Raspberry_Schematic.pdf)
 
 
 ### Flow of data 
