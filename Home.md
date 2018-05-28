@@ -4,8 +4,10 @@ Cars entering the school using the ancient stickers were a concern since there h
 
 # Team Members
 
-[https://imgur.com/a/Ho7EpTi]
-Left to Right:
+![Left to Right:](https://i.imgur.com/46yQxQF.png)
+
+
+
 * [Kayahan Taşyaran](https://github.com/ktasyaran) 
 * [Ali Kaan Gündüz](https://github.com/alikaang) 
 * Tuğçe Delipınar 
