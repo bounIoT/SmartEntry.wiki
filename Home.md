@@ -33,3 +33,9 @@ In this part, describe your development environment. Mainly,
 * Development Operating System such as ubuntu 16.04.1
 * Development tools(nodeJs, react, node-RED etc., mongoDB) with exact version such as node-RED v0.17
 * System Configurations for each file existing in Repository
+
+
+# References
+
+* [Create a connection in MongoDB] ()
+* [Create GET-POST in Node-RED](https://www.compose.com/articles/5-minute-signup-with-node-red-and-compose/)
