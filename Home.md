@@ -16,8 +16,8 @@ Left to Right:
 *Toggle Switch
 *5mm LED and resistors
 
-Schematic:
-https://docs.google.com/viewer?url=https://github.com/bounIoT/SmartEntry/blob/master/Figures/Raspberry_Schematic.pdf
+### Schematic:
+*[Schematic](https://docs.google.com/viewer?url=https://github.com/bounIoT/SmartEntry/blob/master/Figures/Raspberry_Schematic.pdf)
 
 
 ### Flow of data 
