@@ -33,9 +33,9 @@ Draw flow of data in your **implementation**. At each node, specify the name of 
 
 * Operating System: [Raspbian](https://www.raspbian.org)
 * Cloud: [IBM Bluemix](https://www.ibm.com/cloud/), [MLab](https://mlab.com)
-* Database: [MongoDB  3.4.14](https://www.mongodb.com)
+* Database: [MongoDB v3.4.14](https://www.mongodb.com)
 * Languages: JavaScript, HTML
-* Development Environment: [Node-RED](https://nodered.org)
+* Development Environment: [Node-RED v0.18.5](https://nodered.org)
 * System Configurations for each file existing in Repository
 
 
