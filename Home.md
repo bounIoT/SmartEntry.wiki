@@ -1,32 +1,27 @@
-
 # Description of the project
 
-Describe your project here ...
+Cars entering the school using the ancient stickers were a concern since there had been many events regarding security. Our proposal was to use passive RFID tags integrated in stickers to identify cars in campus. At first, this may seem no different than a simple automation system. With a database deployed in a cloud system which can be monitored in real time, enables us to perform different operations using data obtained by RFID stations around the campus, like logging entries, setting alarms around prohibited zones and estimating empty parking spot count.
 
 # Team Members
 
-* [Kayahan Taşyaran](https://github.com/ktasyaran)
-* [Ali Kaan Gündüz](https://github.com/alikaang)
-* Tuğçe Delipınar
- 
-# Repository Structure 
-### Please put the codes under the following folders. 
-* Node: Code for embedded processing and connectivity
-* Cloud: Code for cloud
-* UI: Code for user interface(s)
-* Figures
-   * Screenshot(s) of UI 
-   * Hardware Images used in project
-   * Any necessary figure that makes your project clear
-* Others: Please specify
-
-## Please write all necessary comments on your codes. If you have used an open source code, please give the link only with special thanks to the code owner.
+(https://imgur.com/a/Ho7EpTi)
+Left to Right:
+* [Kayahan Taşyaran](https://github.com/ktasyaran) 
+* [Ali Kaan Gündüz](https://github.com/alikaang) 
+* Tuğçe Delipınar 
 
 ### Hardware setup
-Components and boards that you use. Specify board-component connections by writing pin-to-pin connections. Experienced students may prefer drawing schematics.
+*RC522
+*Raspberry Bi Model B
+*Toggle Switch
+*5mm LED and resistors
+
+Schematic:
+(https://github.com/bounIoT/SmartEntry/blob/master/Figures/Raspberry_Schematic.pdf)
+
 
 ### Flow of data 
-Draw flow of data in your **implementation**. At each node, specify the name of the code that processes the input data and produces the output. Note that the code name, input data name, output name must be consistent with the names at the Code part.
+(https://github.com/bounIoT/SmartEntry/blob/master/Figures/DataFlow.PNG)
 
 ### Tools
 * Operating System: [Raspbian](https://www.raspbian.org)
@@ -42,3 +37,4 @@ Draw flow of data in your **implementation**. At each node, specify the name of 
 * [Create a connection in MongoDB](https://www.compose.com/articles/power-prototyping-with-mongodb-and-node-red-2/)
 * [Create GET-POST in Node-RED](https://www.compose.com/articles/5-minute-signup-with-node-red-and-compose/)
 * Lab 1 (in Node-RED flow) and Lab 4 materials (UI Part) used in course [CmpE490](https://www.cmpe.boun.edu.tr/courses/cmpe490/2018/spring)
+* [Reading RFID MiFare cards into Watson IoT Platform using your Raspberry Pi 3](https://developer.ibm.com/recipes/tutorials/reading-rfid-mifare-cards-into-watson-iot-platform-using-your-raspberry-pi-3/)
