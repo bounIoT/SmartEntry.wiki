@@ -28,7 +28,7 @@ Components and boards that you use. Specify board-component connections by writi
 ### Flow of data 
 Draw flow of data in your **implementation**. At each node, specify the name of the code that processes the input data and produces the output. Note that the code name, input data name, output name must be consistent with the names at the Code part.
 
-### Development Environment
+### Tools
 * Operating System: [Raspbian](https://www.raspbian.org)
 * Cloud: [IBM Bluemix](https://www.ibm.com/cloud/), [MLab](https://mlab.com)
 * Database: [MongoDB v3.4.14](https://www.mongodb.com)
