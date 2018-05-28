@@ -6,7 +6,7 @@ Describe your project here ...
 # Team Members
 
 * [Kayahan Taşyaran](https://github.com/ktasyaran)
-* Ali Kaan Gündüz
+* [Ali Kaan Gündüz] (https://github.com/alikaang)
 * Tuğçe Delipınar
 
 Introduce yourself shortly... 
